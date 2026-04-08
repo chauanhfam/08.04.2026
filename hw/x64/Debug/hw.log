@@ -1,0 +1,6 @@
+﻿  Source.cpp
+D:\hw\hw\function.h(6,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+D:\hw\hw\Source.cpp(8,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  hw.vcxproj -> D:\hw\x64\Debug\hw.exe
